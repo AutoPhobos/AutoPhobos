@@ -11,11 +11,10 @@
 
 ### CURRENTLY FOCUSED ON
 
-* LLM & AI Agent Security
+* AI Red Teaming Path by HTB
 * Web Application Security
-* AI → API → Tool Trust Boundaries
+* COAE by HTB 
 * OWASP GenAI / LLM Security
-* Security Automation & Research
 
 ### TECH I WORK WITH
 
