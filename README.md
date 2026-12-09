@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm AutoPhobos</h1>
+<h1 align="center">AutoPhobos</h1>
 <h3 align="center">Aspiring AI Security Engineer · AI Red Teaming · Agent Security Research</h3>
  
 <p align="center">
@@ -9,7 +9,7 @@
   <img src="https://static.wikitide.net/2b2twiki/c/c7/Interdimensional_Bridge.png"/>
 </p>
  
-### ABOUT ME
+### WHAT I DO
  
 I break AI systems to understand how to make them safer. My focus is offensive security for LLMs and AI agents: prompt injection, jailbreaks, data leakage and persistence in agentic systems.
  
