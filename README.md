@@ -50,8 +50,7 @@ I break AI systems to understand how to make them safer. My focus is offensive s
  
 **[Phobos Client](https://github.com/AutoPhobos/REPO-NAME)**
  
-> A Minecraft utility client built for anarchy PvP. Where my interest in breaking systems and bypassing protections started.
- 
+> A Minecraft utility client built for anarchy PvP. 
 ---
  
 <p align="center">
