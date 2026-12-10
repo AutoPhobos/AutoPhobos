@@ -6,7 +6,7 @@
 </p>
  
 <p align="center">
-  <img src="[https://static.wikitide.net/2b2twiki/c/c7/Interdimensional_Bridge.png](https://media.discordapp.net/attachments/1333874439602835466/1580664532630511767/image.png?ex=6b1c4c0f&is=6b1afa8f&hm=e16cca29c2ee71d8d38e7ebd945482320f1d1071fc23550ac0c957f97c80f98c&format=webp&quality=lossless&width=640&height=361)"/>
+  <img src="assets/banner.png" width="640"/>
 </p>
  
 ### WHAT I DO
