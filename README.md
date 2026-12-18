@@ -6,7 +6,7 @@
 </p>
  
 <p align="center">
-  <img src="assets/banner.png" width="640"/>
+  <img src="assets/sefsefsef.jpg" width="640"/>
 </p>
  
 ### WHAT I DO
