@@ -9,9 +9,6 @@
   <img src="assets/sefsefsef.jpg" width="640"/>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AutoPhobos&theme=dracula&hide_border=true" />
-</p>
  
 ### WHAT I DO
  
