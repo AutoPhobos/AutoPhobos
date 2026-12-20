@@ -9,7 +9,9 @@
   <img src="assets/sefsefsef.jpg" width="640"/>
 </p>
 
-[Activity Graph](https://workers.dev<AutoPhobos>&theme=dracula)
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AutoPhobos&bg_color=111111&color=FFFFFF&line=9FEF00&point=FFFFFF&area=true&hide_border=true&custom_title=AutoPhobos%20Activity" />
+</p>
  
 ### WHAT I DO
  
