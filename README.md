@@ -8,6 +8,8 @@
 <p align="center">
   <img src="assets/sefsefsef.jpg" width="640"/>
 </p>
+
+![Activity Graph](https://workers.dev<AutoPhobos>&theme=dracula)
  
 ### WHAT I DO
  
