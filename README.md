@@ -10,7 +10,7 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AutoPhobos&bg_color=111111&color=FFFFFF&line=9FEF00&point=FFFFFF&area=true&hide_border=true&custom_title=AutoPhobos%20Activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AutoPhobos&theme=dracula&hide_border=true" />
 </p>
  
 ### WHAT I DO
