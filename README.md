@@ -20,12 +20,16 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
 * **OWASP Top 10 for LLM / GenAI Security**
 * **Web Application Security**
 * **Research:** persistence and re-infection in AI agents
+
+---
  
 ### RESEARCH
  
 **[Hydra Persistence](https://github.com/AutoPhobos/REPO-NAME)** *(work in progress)*
  
 > How AI agents can be compromised through multiple persistence channels (memory, files, tools, configs) that re-infect each other after cleanup. Cut off one head, two grow back.
+
+---
  
 ### TECH I WORK WITH
  
@@ -51,14 +55,16 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
   <img src="https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
   <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </p>
- 
+---
+
 ### OPEN SOURCE CONTRIBUTIONS
  
 **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** · [my contribution](https://github.com/Tencent/AI-Infra-Guard/pull/PR-NUMBER)
  
 > A.I.G is a full-stack AI red teaming platform by Tencent Zhuque Lab, covering agent, skills, MCP and AI infrastructure scanning as well as LLM jailbreak evaluation.
 > **My contribution:** DESCRIBE-YOUR-CONTRIBUTION
- 
+---
+
 ### PROJECTS
  
 **[Phobos Client](https://github.com/AutoPhobos/REPO-NAME)**
