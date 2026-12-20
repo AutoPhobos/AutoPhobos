@@ -66,6 +66,3 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
 > A Minecraft utility client built for anarchy PvP. 
 ---
  
-<p align="center">
-  <img src="https://img.shields.io/badge/HACK%20THE%20BOX-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-</p>
