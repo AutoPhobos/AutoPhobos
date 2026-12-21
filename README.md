@@ -64,7 +64,7 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
 **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** · [my contribution](https://github.com/Tencent/AI-Infra-Guard/pull/PR-NUMBER)
  
 > A.I.G is a full-stack AI red teaming platform by Tencent Zhuque Lab, covering agent, skills, MCP and AI infrastructure scanning as well as LLM jailbreak evaluation.
-> **My contribution:** DESCRIBE-YOUR-CONTRIBUTION
+> **My contribution:** Bugfixes and Testing
 ---
 
 ### PROJECTS
