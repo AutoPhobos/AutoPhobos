@@ -34,30 +34,40 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
  
 ### TECH I WORK WITH
  
+<h3 align="left">Languages</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=3776AB"/>
-  <img src="https://img.shields.io/badge/MOJO%20🔥-111111?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/KOTLIN-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/>
-  <img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/BASH-111111?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
- </p>
+  <img alt="Python" src="https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=3776AB"/>
+  <img alt="Mojo" src="https://img.shields.io/badge/MOJO%20🔥-111111?style=for-the-badge"/>
+  <img alt="Kotlin" src="https://img.shields.io/badge/KOTLIN-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/>
+  <img alt="Java" src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF"/>
+  <img alt="Bash" src="https://img.shields.io/badge/BASH-111111?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
+</p>
 
- <p align="left">
-  <img src="https://img.shields.io/badge/LLM-111111?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/HUGGING%20FACE-111111?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
-  <img src="https://img.shields.io/badge/CLAUDE-111111?style=for-the-badge&logo=claude&logoColor=D97757"/>
-  <img src="https://img.shields.io/badge/AI%20RED%20TEAMING-111111?style=for-the-badge&logo=hackaday&logoColor=FF3B3B"/>
-  <img src="https://img.shields.io/badge/HACK%20THE%20BOX-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-  <img src="https://img.shields.io/badge/KALI%20LINUX-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94"/>
-  <img src="https://img.shields.io/badge/BURP%20SUITE-111111?style=for-the-badge&logo=burpsuite&logoColor=FF6633"/>
-  <img src="https://img.shields.io/badge/OWASP-111111?style=for-the-badge&logo=owasp&logoColor=FFFFFF"/>
-  <img src="https://img.shields.io/badge/OWASP%20LLM%20TOP%2010-111111?style=for-the-badge&logo=owasp&logoColor=FF4F4F"/>
-  <img src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-  <img src="https://img.shields.io/badge/WINDOWS-111111?style=for-the-badge&logo=windows&logoColor=0078D4"/>
-  <img src="https://img.shields.io/badge/VS%20CODE-111111?style=for-the-badge&logo=vscodium&logoColor=2F80ED"/>
-  <img src="https://img.shields.io/badge/CLAUDE%20CODE-111111?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
-  <img src="https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<h3 align="left">AI Security &amp; Pentesting</h3>
+<p align="left">
+  <img alt="AI Red Teaming" src="https://img.shields.io/badge/AI%20RED%20TEAMING-111111?style=for-the-badge&logo=hackaday&logoColor=FF3B3B"/>
+  <img alt="OWASP LLM Top 10" src="https://img.shields.io/badge/OWASP%20LLM%20TOP%2010-111111?style=for-the-badge&logo=owasp&logoColor=FF4F4F"/>
+  <img alt="OWASP" src="https://img.shields.io/badge/OWASP-111111?style=for-the-badge&logo=owasp&logoColor=FFFFFF"/>
+  <img alt="Hack The Box" src="https://img.shields.io/badge/HACK%20THE%20BOX-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
+  <img alt="Burp Suite" src="https://img.shields.io/badge/BURP%20SUITE-111111?style=for-the-badge&logo=burpsuite&logoColor=FF6633"/>
+  <img alt="Kali Linux" src="https://img.shields.io/badge/KALI%20LINUX-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94"/>
+</p>
+
+<h3 align="left">AI &amp; LLMs</h3>
+<p align="left">
+  <img alt="LLM" src="https://img.shields.io/badge/LLM-111111?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
+  <img alt="Hugging Face" src="https://img.shields.io/badge/HUGGING%20FACE-111111?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
+  <img alt="Claude" src="https://img.shields.io/badge/CLAUDE-111111?style=for-the-badge&logo=claude&logoColor=D97757"/>
+  <img alt="Claude Code" src="https://img.shields.io/badge/CLAUDE%20CODE-111111?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
+</p>
+
+<h3 align="left">Tools &amp; Platforms</h3>
+<p align="left">
+  <img alt="Git" src="https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
+  <img alt="GitHub" src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20CODE-111111?style=for-the-badge&logo=vscodium&logoColor=2F80ED"/>
+  <img alt="Linux" src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+  <img alt="Windows" src="https://img.shields.io/badge/WINDOWS-111111?style=for-the-badge&logo=windows&logoColor=0078D4"/>
 </p>
 
 ---
