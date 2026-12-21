@@ -18,7 +18,6 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
  
 * **HTB AI Red Teaming Path** → working towards the **COAE** certification
 * **Projects** Phobos and ML Model for Basefinding
-* **OWASP Top 10 for LLM / GenAI Security**
 * **Web Application Security**
 * **Research:** persistence and re-infection in AI agents
 
