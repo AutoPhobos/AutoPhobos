@@ -40,6 +40,9 @@ I like researching and developing systems like AI Infra, Cyber Security and Mine
   <img src="https://img.shields.io/badge/KOTLIN-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/>
   <img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF"/>
   <img src="https://img.shields.io/badge/BASH-111111?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
+ </p>
+
+ <p align="left">
   <img src="https://img.shields.io/badge/LLM-111111?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
   <img src="https://img.shields.io/badge/HUGGING%20FACE-111111?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
   <img src="https://img.shields.io/badge/CLAUDE-111111?style=for-the-badge&logo=claude&logoColor=D97757"/>
